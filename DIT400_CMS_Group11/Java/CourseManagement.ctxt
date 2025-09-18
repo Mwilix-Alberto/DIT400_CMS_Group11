@@ -1,0 +1,23 @@
+#BlueJ class context
+comment0.target=CourseManagement
+comment1.params=
+comment1.target=void\ loadCourses()
+comment10.params=args
+comment10.target=void\ main(java.lang.String[])
+comment2.params=
+comment2.target=void\ saveCourses()
+comment3.params=sc
+comment3.target=void\ addCourse(java.util.Scanner)
+comment4.params=sc
+comment4.target=void\ deleteCourse(java.util.Scanner)
+comment5.params=
+comment5.target=void\ listCourses()
+comment6.params=sc
+comment6.target=void\ searchCourse(java.util.Scanner)
+comment7.params=sc
+comment7.target=void\ updateCourse(java.util.Scanner)
+comment8.params=sc
+comment8.target=boolean\ login(java.util.Scanner)
+comment9.params=sc
+comment9.target=void\ registerUser(java.util.Scanner)
+numComments=11
